@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Najaf Ali · Engineer</title>
+<meta name="description" content="Najaf Ali, senior full stack, frontend, backend and AI-native engineer in The Hague. React, TypeScript, Node.js, NestJS, Python, AWS serverless, Claude Code, MCP, secure authentication (OAuth 2.0, OIDC, RBAC). Dutch HSM permit, EU Blue Card eligible.">
+<meta name="keywords" content="Senior Full Stack Engineer, Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, Angular, Vue.js, Frontend Engineer, Backend Engineer, AI-Native Engineer, React, TypeScript, Next.js, React Router 7, Node.js, NestJS, Python, FastAPI, AWS, Serverless, GraphQL, PostgreSQL, DynamoDB, Nx monorepo, Claude Code, MCP, Model Context Protocol, agentic development, LLM, RAG, security, OAuth 2.0, OIDC, JWT, RBAC, IAM least privilege, application security, RSA, ECC, post-quantum cryptography, PQC, ML-KEM, ML-DSA, crypto-agility, Netherlands, Germany, The Hague, Amsterdam, Berlin, Munich">
+<meta property="og:title" content="Najaf Ali · Senior Full Stack and AI-Native Engineer">
+<meta property="og:description" content="React, TypeScript, Node.js, Python and AWS. Builds secure, cloud-native platforms and AI agent workflows. Based in The Hague.">
+<meta property="og:type" content="profile">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Najaf Ali","jobTitle":"Senior Full Stack Engineer","worksFor":{"@type":"Organization","name":"Fugro"},"address":{"@type":"PostalAddress","addressLocality":"The Hague","addressCountry":"NL"},"email":"mailto:najafalimirrani@gmail.com","sameAs":["https://www.linkedin.com/in/najaf-ali-mirrani","https://github.com/Najaf-Mirrani"],"knowsAbout":["React","TypeScript","Node.js","NestJS","Python","FastAPI","AWS","GraphQL","Claude Code","Model Context Protocol","OAuth 2.0","OpenID Connect","RBAC","Post-quantum cryptography"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, precise, confident engineer; work-first, no slogans
+   IDEA: a survey chart from offshore geo-data work: contours, depth soundings, a plotted route
+   PICTURE: a topographic contour chart with labelled survey stations for each discipline
+   COLOUR and TYPE: deep sea teal ground, chart paper, survey-buoy orange accent; Archivo + Source Sans 3
+   LAYOUT: chart hero band, role lens with keywords, timeline, projects, security, contact */
+:root{color-scheme:light dark;--bg:light-dark(#f4f2ec,#0d1b20);--paper:light-dark(#ffffff,#132730);--ink:light-dark(#10262d,#e6eeee);--mute:light-dark(#4d6268,#9db1b4);--sea:light-dark(#0b4552,#0e3640);--line:light-dark(#d8d4c9,#24414a);--acc:#ff5a1f;--acc2:light-dark(#c2410c,#ff8a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin-bottom:14px}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+a{color:inherit}.lede{color:var(--mute);max-width:66ch;margin:0 0 28px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--sea) 94%,transparent);backdrop-filter:blur(8px);color:#eaf4f4}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+.nav b{font-family:Archivo;font-size:18px;margin-right:auto}
+.nav a{text-decoration:none;font-size:15px;opacity:.85;padding:8px 0}.nav a:hover{opacity:1;color:var(--acc)}
+@media(max-width:600px){.nav .links{display:none}}
+</style>
+<nav class="nav" aria-label="Main"><div class="wrap"><b>Najaf Ali</b><span class="links"><a href="#roles">Roles</a> · <a href="#experience">Experience</a> · <a href="#projects">Projects</a> · <a href="#security">Security</a> · <a href="#contact">Contact</a></span></div></nav>
+
+<style>
+.hero{background:var(--sea);color:#eef6f5}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px);font-weight:800}
+.hero .role{font:700 clamp(19px,2.2vw,24px) Archivo;color:var(--acc);margin:12px 0 16px}
+.hero p{color:#c9dcdc;max-width:56ch;margin:0 0 20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none}
+.hero .chips li{border:1px solid #3f7480;border-radius:99px;padding:4px 12px;font-size:15px;color:#e3efef}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--acc);cursor:pointer;font:600 16px "Source Sans 3",sans-serif}
+.btn.fill{background:var(--acc);color:#1a0a03}.btn.ghost{background:transparent;color:inherit}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.chart{aspect-ratio:6/5;width:100%;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -30px #000a}
+.chart svg{display:block;width:100%;height:100%}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.chart{aspect-ratio:16/10}}
+</style>
+<header class="hero band"><div class="wrap">
+  <div>
+    <h1>Najaf Ali</h1>
+    <div class="role">Senior Full Stack &amp; AI-Native Engineer</div>
+    <p>I build secure, cloud-native platforms end to end with React, TypeScript, Node.js, Python and AWS, and I bring AI agents into how teams ship. 7+ years across the Netherlands, UAE, UK and Pakistan. Currently at Fugro in The Hague, architecting VirGeo®, an enterprise geo-data exchange platform.</p>
+    <ul class="chips"><li>Dutch HSM permit</li><li>EU Blue Card eligible</li><li>Open to NL &amp; Germany</li><li>English · Dutch A2</li></ul>
+    <div class="row"><a class="btn fill" href="#roles">Pick a role, get the resume</a><a class="btn ghost" href="#contact">Contact</a></div>
+  </div>
+  <div class="chart" role="img" aria-label="Contour survey chart with stations for frontend, backend, AI and security work">
+    <svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <radialGradient id="g1" cx="38%" cy="42%" r="70%"><stop offset="0" stop-color="#1d6b78"/><stop offset="1" stop-color="#072f38"/></radialGradient>
+        <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#ffffff14"/></pattern>
+      </defs>
+      <rect width="600" height="500" fill="url(#g1)"/><rect width="600" height="500" fill="url(#grid)"/>
+      <g fill="none" stroke="#8fd3d6" stroke-opacity=".45">
+        <path d="M230 210c40-60 140-50 160 10s-40 110-110 100-90-50-50-110z"/>
+        <path d="M200 205c50-95 205-80 225 15s-70 150-160 140-125-70-65-155z"/>
+        <path d="M168 200c60-130 270-110 292 25s-100 190-210 178-160-90-82-203z"/>
+        <path d="M135 195c70-165 335-140 360 35s-130 230-262 216-195-110-98-251z"/>
+        <path d="M100 190c80-200 400-170 430 45s-160 270-312 254-232-130-118-299z"/>
+        <path d="M62 185c90-235 470-200 505 55s-190 310-365 292-270-150-140-347z"/>
+        <path d="M455 60c30-25 80-10 85 25s-35 55-70 45-40-45-15-70z"/>
+        <path d="M440 50c40-40 115-20 118 30s-50 80-98 66-60-66-20-96z"/>
+        <path d="M60 420c30-30 90-20 100 10s-40 50-75 40-45-25-25-50z"/>
+      </g>
+      <g fill="#cfe9ea" fill-opacity=".55" font-family="Source Sans 3, sans-serif" font-size="11">
+        <text x="300" y="268">-12</text><text x="420" y="330">-24</text><text x="120" y="330">-36</text><text x="520" y="420">-48</text><text x="80" y="110">-60</text>
+      </g>
+      <path d="M120 380 L250 300 L320 235 L440 160 L500 95" fill="none" stroke="#ff5a1f" stroke-width="3" stroke-dasharray="10 8" stroke-linecap="round"/>
+      <g font-family="Archivo, sans-serif" font-weight="700" font-size="15" fill="#fff">
+        <g transform="translate(120 380)"><circle r="11" fill="#ff5a1f"/><circle r="4" fill="#fff"/><text x="18" y="5">Frontend</text></g>
+        <g transform="translate(250 300)"><circle r="11" fill="#ff5a1f"/><circle r="4" fill="#fff"/><text x="18" y="5">Backend</text></g>
+        <g transform="translate(320 235)"><circle r="11" fill="#ff5a1f"/><circle r="4" fill="#fff"/><text x="-112" y="-14">Cloud · AWS</text></g>
+        <g transform="translate(440 160)"><circle r="11" fill="#ff5a1f"/><circle r="4" fill="#fff"/><text x="-60" y="34">Security</text></g>
+        <g transform="translate(500 95)"><circle r="14" fill="#fff"/><circle r="6" fill="#ff5a1f"/><text x="-150" y="-20">AI-native delivery</text></g>
+      </g>
+      <g font-family="Source Sans 3, sans-serif" font-size="12" fill="#cfe9ea"><text x="24" y="478">Survey line · 2019 → today</text><text x="470" y="478">N 52°04′ E 4°18′</text></g>
+    </svg>
+  </div>
+</div></header>
+
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tabs button{min-height:44px;padding:8px 18px;border-radius:99px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font:600 16px "Source Sans 3",sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--sea);border-color:var(--sea);color:#fff}
+.lens{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,36px)}
+.lens h3{font-size:26px;margin-bottom:10px}.lens p{margin:0 0 18px}
+.kw{display:flex;flex-wrap:wrap;gap:7px;list-style:none;margin:0;padding:0}
+.kw li{background:color-mix(in srgb,var(--sea) 10%,var(--paper));border-radius:6px;padding:3px 10px;font-size:15px}
+.lens h4{font:700 15px Archivo;margin:0 0 10px;color:var(--mute)}
+.hl{margin:0 0 18px;padding-left:18px}.hl li{margin-bottom:6px}
+@media(max-width:800px){.lens{grid-template-columns:1fr}}
+</style>
+<section id="roles" class="band"><div class="wrap">
+  <h2>One engineer, six ways to read the work</h2>
+  <p class="lede">Choose the role you are hiring for. Each view has its own summary, keywords and a tailored two-page resume. Share a direct link with #frontend, #backend, #full-stack, #java, #ai-native or #project-manager.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="lens" id="lens" role="tabpanel" aria-live="polite"></div>
+</div></section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+.tl li{position:relative;padding:0 0 30px 26px}
+.tl li::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px var(--bg)}
+.tl .when{font-weight:600;color:var(--acc2);white-space:nowrap}.tl h3{font-size:21px;margin:2px 0 4px}.tl p{margin:0;color:var(--mute);max-width:75ch}
+</style>
+<section id="experience" class="band" style="background:var(--paper)"><div class="wrap">
+  <h2>Experience</h2>
+  <ol class="tl">
+    <li><div class="when">Sep 2025 – present · The Hague</div><h3>Innovation Engineer, Fugro</h3><p>Architect VirGeo®, an enterprise platform for secure engineering-data exchange: React Router 7 SSR, Nx monorepo (3 apps, 10+ libraries), serverless Python / FastAPI and Node.js on AWS, Cognito with OAuth 2.0 / OIDC and RBAC, Databricks and GIS integrations. Introduced the team's agentic workflow with Claude Code, custom MCP servers, review gates and AI cost controls.</p></li>
+    <li><div class="when">Aug 2023 – Aug 2025 · Dubai</div><h3>Software Engineer, Fugro</h3><p>Led frontend development of Geo-data Intelligence (GDI), a cloud engineering-analytics platform. Next.js and NestJS across the stack; cut page load time by about 25%.</p></li>
+    <li><div class="when">Aug 2022 – Aug 2023 · London (remote)</div><h3>Software Engineer, Aceso Analytics</h3><p>Led a team of 5 on Stack8s, a cloud observability SaaS. Introduced TDD (about 40% fewer production defects) and improved delivery efficiency by about 20%.</p></li>
+    <li><div class="when">Aug 2019 – Jul 2022 · Lahore</div><h3>Software Engineer, Intech Process Automation</h3><p>Enterprise apps for industrial automation with React, NestJS, GraphQL and PostgreSQL. Reusable patterns cut development time by about 20%.</p></li>
+  </ol>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{font-size:20px;margin-bottom:8px}.card p{margin:0 0 12px;color:var(--mute)}.card small{font-size:14px;color:var(--ink)}
+</style>
+<section id="projects" class="band"><div class="wrap">
+  <h2>Selected projects</h2>
+  <div class="grid">
+    <article class="card"><h3>Songplace.io · live</h3><p>Side project: a two-sided music-promotion marketplace where artists launch playlist campaigns and verified curators review them, with curator matching and Stripe payments. <a href="https://www.songplace.io/">songplace.io</a></p><small>React · Stripe</small></article>
+    <article class="card"><h3>VirGeo® · Fugro</h3><p>Secure exchange of geotechnical and geospatial data between global teams and client organizations, with large-file streaming and asset tracking.</p><small>React Router 7 · Nx · FastAPI · AWS · Cognito</small></article>
+    <article class="card"><h3>Geo-data Intelligence · Fugro</h3><p>Cloud analytics for borehole digitization, geospatial visualization and engineering calculations.</p><small>Next.js · NestJS · Plotly.js · Leaflet</small></article>
+    <article class="card"><h3>Stack8s · Aceso Analytics</h3><p>Observability SaaS with real-time dashboards for infrastructure, servers and applications.</p><small>React · GraphQL · MQTT · Docker</small></article>
+    <article class="card"><h3>LLM-powered web app</h3><p>Personal project: Claude API with tool use, streaming and structured outputs, an MCP server for app data, and prompt caching to keep cost per request low.</p><small>Claude API · MCP · TypeScript</small></article>
+    <article class="card"><h3>CareHome</h3><p>IoT monitoring platform for elderly care, with real-time sensor analytics dashboards.</p><small>React · Node.js · MQTT</small></article>
+  </div>
+</div></section>
+
+<style>
+.sec{background:var(--sea);color:#eaf4f4}.sec .lede{color:#bcd3d3}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.sec .card{background:#ffffff0d;border-color:#ffffff26}.sec .card p,.sec .card li{color:#d3e4e4}
+.sec .card ul{margin:0;padding-left:18px}.sec .card li{margin-bottom:6px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;margin-bottom:10px}
+.tag.on{background:#2fbf8f;color:#062018}.tag.lr{background:var(--acc);color:#1a0a03}
+</style>
+<section id="security" class="band sec"><div class="wrap">
+  <h2>Security, in production and in study</h2>
+  <p class="lede">I keep this list honest: the left column is what I run in production; the right column is what I am studying now.</p>
+  <div class="cols">
+    <div class="card"><span class="tag on">In production</span><h3>Identity and access</h3><ul><li>Authentication and authorization (AuthN/AuthZ) with AWS Cognito</li><li>OAuth 2.0, OpenID Connect (OIDC), JWT</li><li>Role-based access control (RBAC) across platform modules</li><li>IAM least-privilege policies on AWS</li></ul></div>
+    <div class="card"><span class="tag on">In production</span><h3>Secure AI engineering</h3><ul><li>Agent permission boundaries and guardrails</li><li>Human review of every agent pull request, test-coverage gates in CI</li><li>Prompt-injection awareness in LLM features</li></ul></div>
+    <div class="card"><span class="tag lr">Currently learning</span><h3>Cryptography</h3><ul><li>Applied cryptography: RSA, ECC, PKI</li><li>Post-quantum cryptography (PQC): NIST ML-KEM and ML-DSA</li><li>Crypto-agility and migration planning</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.contact dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px}.contact dt{font-weight:600;color:var(--mute)}.contact dd{margin:0;overflow-wrap:anywhere}
+#copied{font-size:15px;color:var(--acc2);margin-left:10px}
+@media(max-width:700px){.contact .wrap{grid-template-columns:1fr}}
+footer{padding:24px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+</style>
+<section id="contact" class="band contact"><div class="wrap">
+  <div><h2>Let's talk</h2><p class="lede">Open to senior engineering roles in the Netherlands and Germany: on-site, hybrid or remote. I already hold a Dutch Highly Skilled Migrant permit and am eligible for the EU Blue Card.</p>
+    <div class="row"><a class="btn fill" href="mailto:najafalimirrani@gmail.com">Email me</a><button class="btn ghost" id="copy" type="button">Copy email</button><span id="copied" aria-live="polite"></span></div></div>
+  <dl><dt>Email</dt><dd>najafalimirrani@gmail.com</dd><dt>Phone</dt><dd>+31 6 8516 0716</dd><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/najaf-ali-mirrani">linkedin.com/in/najaf-ali-mirrani</a></dd><dt>GitHub</dt><dd><a href="https://github.com/Najaf-Mirrani">github.com/Najaf-Mirrani</a></dd><dt>Based in</dt><dd>The Hague, Netherlands</dd></dl>
+</div></section>
+<footer><div class="wrap">© <span id="yr"></span> Najaf Ali · Hand-built static site on Cloudflare Pages with strict security headers.</div></footer>
+
+<script>
+{
+const R=[
+ {id:"frontend",tab:"Frontend",title:"Senior Frontend Engineer",pdf:"Najaf_Ali_Resume_Frontend_Engineer.pdf",
+  sum:"Large-scale React and TypeScript applications with SSR, design systems and data-heavy geospatial dashboards. Strong on performance, accessibility and secure sign-in flows.",
+  hl:["Nx monorepo of 3 apps and 10+ shared libraries, with module boundaries","React Router 7 SSR with type-safe loaders and actions","Page load time cut by about 25% (GDI)"],
+  kw:["React 18","TypeScript","Next.js","React Router 7","SSR","Nx monorepo","Micro-frontends","Design systems","Storybook","Tailwind CSS","MUI","shadcn/ui","React Query","Apollo GraphQL","Zod","Core Web Vitals","WCAG accessibility","Angular","Vue.js","Plotly.js","Leaflet","Jest","Vitest","React Testing Library","OAuth 2.0 / OIDC","Vite"]},
+ {id:"backend",tab:"Backend",title:"Senior Backend Engineer",pdf:"Najaf_Ali_Resume_Backend_Engineer.pdf",
+  sum:"APIs and cloud services with Node.js / NestJS and Python / FastAPI. Serverless and event-driven systems on AWS, relational data on PostgreSQL, and identity done right.",
+  hl:["Serverless FastAPI and Node.js services on Lambda, Fargate, API Gateway, DynamoDB, SNS","Cognito with OAuth 2.0 / OIDC, RBAC and IAM least privilege","Large-file processing and Databricks / GIS integrations"],
+  kw:["Node.js","NestJS","Express.js","Python","FastAPI","REST","GraphQL","API design","PostgreSQL","TypeORM","DynamoDB","Databricks","Serverless","Event-driven","AWS Lambda","Fargate","API Gateway","SNS","S3","MQTT","Docker","CI/CD","AuthN/AuthZ","RBAC","IAM least privilege","MCP servers"]},
+ {id:"full-stack",tab:"Full Stack",title:"Senior Full Stack Engineer",pdf:"Najaf_Ali_Resume_Full_Stack_Engineer.pdf",
+  sum:"Cloud-native platforms end to end, from React Router 7 SSR to serverless Python services on AWS, with team leadership and engineering standards to match.",
+  hl:["Architect of VirGeo®, Fugro's secure data-exchange platform","Led a team of 5; TDD cut production defects by about 40%","Introduced agentic development with review and test gates"],
+  kw:["React","TypeScript","Node.js","NestJS","Python","FastAPI","Next.js","React Router 7","Angular","Vue.js","GraphQL","REST","PostgreSQL","DynamoDB","AWS","Serverless","Docker","GitHub Actions","Nx","TDD","OAuth 2.0 / OIDC","RBAC","Claude Code","MCP","Agile / Scrum"]},
+ {id:"java",tab:"Java Full Stack",title:"Senior Full Stack Engineer (Java)",pdf:"Najaf_Ali_Resume_Java_Full_Stack_Engineer.pdf",
+  sum:"The whole stack: Java / Spring Boot and Node.js / NestJS services, Python on serverless AWS, and React, Angular and Vue.js frontends in TypeScript.",
+  hl:["Spring Boot, Spring Data JPA and Spring Security alongside NestJS and FastAPI","Architect of VirGeo®, Fugro's secure data-exchange platform","Led a team of 5; TDD cut production defects by about 40%"],
+  kw:["Java","Spring Boot","Spring MVC","Spring Data JPA","Hibernate","Spring Security","Maven","Gradle","JUnit 5","Mockito","REST API design","TypeScript","React","Angular","Vue.js","Node.js","NestJS","Python","PostgreSQL","AWS","Docker","CI/CD","OAuth 2.0 / OIDC","RBAC"]},
+ {id:"ai-native",tab:"AI-Native",title:"AI-Native Full Stack Engineer",pdf:"Najaf_Ali_Resume_AI_Native_Engineer.pdf",
+  sum:"Builds software with AI agents and builds AI into software: agent harnesses, custom MCP servers, context engineering and token-cost control, on a solid full stack base.",
+  hl:["Team agentic workflow: Claude Code subagents, hooks, CLAUDE.md, permission rules","MCP servers giving agents real API and project context","AI cost controls: model tiering, prompt caching, context budgets"],
+  kw:["Agentic development","Claude Code","Anthropic SDK","Claude API","MCP (Model Context Protocol)","Tool use","Function calling","Context engineering","Prompt engineering","Structured outputs","RAG","Embeddings","Vector search","LLM evaluation","Prompt caching","Model tiering","Batch API","Prompt-injection awareness","GitHub Copilot","Cursor","OpenAI API","Vercel AI SDK"]},
+ {id:"project-manager",tab:"Project Manager",title:"Technical Project Manager",pdf:"Najaf_Ali_Resume_Technical_Project_Manager.pdf",
+  sum:"Engineer-turned delivery lead: realistic estimates, clear trade-offs for stakeholders, and process changes that stick across distributed teams.",
+  hl:["Led 5 engineers through releases and client demos","Delivery efficiency up about 20% through Agile and CI improvements","Rolled out AI coding agents with guardrails and cost governance"],
+  kw:["Agile","Scrum","Kanban","Sprint planning","Backlog refinement","Release coordination","Stakeholder management","Technical roadmap","Team leadership","Mentoring","Jira","CI/CD","TDD","Risk and dependency tracking","AI governance","Distributed teams"]}
+];
+const tabs=document.getElementById("tabs"),lens=document.getElementById("lens");
+tabs.innerHTML=R.map(r=>`<button role="tab" id="t-${r.id}" aria-controls="lens" aria-selected="false">${r.tab}</button>`).join("");
+function show(id){
+  const r=R.find(x=>x.id===id)||R[2];
+  for(const b of tabs.children)b.setAttribute("aria-selected",b.id==="t-"+r.id);
+  lens.innerHTML=`<div><h3>${r.title}</h3><p>${r.sum}</p><h4>Highlights</h4><ul class="hl">${r.hl.map(h=>`<li>${h}</li>`).join("")}</ul><a class="btn fill" href="resumes/${r.pdf}">Download ${r.tab} resume (PDF)</a></div><div><h4>Keywords</h4><ul class="kw">${r.kw.map(k=>`<li>${k}</li>`).join("")}</ul></div>`;
+}
+tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const id=b.id.slice(2);show(id);try{history.replaceState(null,"","#"+id)}catch(_){location.hash=id}});
+tabs.addEventListener("keydown",e=>{if(!["ArrowRight","ArrowLeft"].includes(e.key))return;const bs=[...tabs.children],i=bs.indexOf(document.activeElement);if(i<0)return;const n=bs[(i+(e.key==="ArrowRight"?1:bs.length-1))%bs.length];n.focus();n.click()});
+const fromHash=()=>{const h=location.hash.slice(1);if(R.some(r=>r.id===h)){show(h);document.getElementById("roles").scrollIntoView()}};
+show(location.hash.slice(1));fromHash();window.addEventListener("hashchange",fromHash);
+document.getElementById("yr").textContent=new Date().getFullYear();
+document.getElementById("copy").addEventListener("click",async()=>{const o=document.getElementById("copied");try{await navigator.clipboard.writeText("najafalimirrani@gmail.com");o.textContent="Copied"}catch(_){o.textContent="Select the address on the right to copy"}});
+}
+</script>
+</body>
+</html>
